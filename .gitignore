@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.env*
+release/
+*.pem
+*.key
+.npmrc
+.idea/
+.vscode/
+/AGENTS.md
+/deploy/

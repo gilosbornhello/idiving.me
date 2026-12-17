@@ -1,0 +1,29 @@
+{
+  "name": "idiving-me",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5178 --strictPort",
+    "check": "tsc --noEmit",
+    "build": "npm run check && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4178 --strictPort",
+    "test": "node --test qa/*.test.mjs",
+    "test:browser": "node qa/browser.mjs",
+    "package": "npm run build && node scripts/package.mjs",
+    "test:offline": "node qa/offline.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "5.3.2",
+    "lucide": "1.93.0",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.187.0",
+    "axe-core": "4.14.1",
+    "playwright": "1.66.0",
+    "sharp": "0.35.6",
+    "typescript": "6.0.3",
+    "vite": "8.4.4"
+  }
+}
